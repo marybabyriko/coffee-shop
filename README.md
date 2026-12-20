@@ -22,3 +22,16 @@ npm run typecheck
 npm start
 ```
 *(หรือรันไฟล์โดยตรงด้วยคำสั่ง `node src/app.ts`)*
+
+
+## Coffee Shop API (Lab 04)
+
+### วิธีรันเซิร์ฟเวอร์
+cd server
+npm install
+npm run dev
+
+### วิธีทดสอบ
+cd server
+npm run typecheck
+npm test
